@@ -1,4 +1,4 @@
-version	1.0.3
+version	1.0.4
 file	87441304	f1d41ea8621fc9a63e5b7e3cc7a555b2187438a70c262507a80bebf8ecf45b96	ffmpeg.exe
 file	56548	bcabd8e6db3e8cb59242e8dbdef30bfd9b25be600e2e8f506618008f99138d47	fonts\Aldrich.ttf
 file	168292	9f8f72f1cb06db787a5b32e314a109267e53c505c9f9ab0dad5aa8ff8b219a07	fonts\Almarai.ttf
@@ -337,6 +337,6 @@ file	41054	76e17c87e839db7623ffbaf33916a366461441a66eaddd900ef80f8ec646ed76	sens
 file	3410960	1f519a22e47187f70a1379a48ca604981c4fcf694f4e65b734aaa74a9fba3032	sensors\PawnIO_setup.exe
 file	27032	1e7e6bae5a5bde32f1ae5a7c37a082d1ab03cf89354f7f936ac40be9e39a6531	sensors\PawnIO-modules-LGPL.txt
 file	565	f9faec4fb92b90d7e0f0d4dbf898cecfd6a2e637cee6f3bbab6b8acc936927b5	sensors\remove-helpers.ps1
-file	351232	526e58b1a3618bd729e7ab533e72f39ddb4625acbb0ac8e4c78278574d19d145	Super Light RGB.exe
+file	387584	ce69e53b8411483a690b389945e83a80ba9018b950508aee3d8202830e566d6c	Super Light RGB.exe
 file	202	d714f95a8aebcc77b8960df0d8b3288a2a80e1b448d8c2a724d410db1bddaf0f	Super Light RGB.exe.config
 file	53	8451a6488d26f9046d22a001747540d60177ee655f6447f0de22d91939ee6fa9	update.txt
