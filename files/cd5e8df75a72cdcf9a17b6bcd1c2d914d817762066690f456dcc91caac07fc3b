@@ -1,0 +1,1037 @@
+art	ألعاب/ثعبان
+part	time	60	4	1
+t	0	0	c	mid:1	c4f56a	s=0e2a18	{hh}:{mm}
+part	cpu	35	45	1
+t	0	0	c	tiny:1	6ab04a	s=0e2a18	CPU
+t	0	7	c	tiny:1	ff8a6a	s=0e2a18	{cput}°
+t	0	14	c	mid:1	c4f56a	s=0e2a18	{cpu}%
+i	-9	25	5	0	4	cpu	apple1	apple0
+part	gpu	85	45	1
+t	0	0	c	tiny:1	6ab04a	s=0e2a18	GPU
+t	0	7	c	tiny:1	ff8a6a	s=0e2a18	{gput}°
+t	0	14	c	mid:1	c4f56a	s=0e2a18	{gpu}%
+i	-9	25	5	0	4	gpu	apple1	apple0
+part	date	60	110	0
+t	0	0	c	tiny:1	8ad05a	s=0e2a18	{day} {d} {mon}
+art	ألعاب/صالة آركيد
+part	time	60	109	1
+t	0	0	c	Press Start 2P:8	ffd84a-ff8a2b	s=1a0a20	{hh}:{mm}
+part	cpu	23	46	1
+q	-12	-2	24	25	0a0c1e
+t	0	0	c	tiny:1	ff6a8a		CPU
+t	0	7	c	tiny:1	ff6a8a		{cput}°
+t	0	14	c	mid:1	ffffff		{cpu}%
+part	gpu	60	46	1
+q	-12	-2	24	25	0a0c1e
+t	0	0	c	tiny:1	6ad0ff		GPU
+t	0	7	c	tiny:1	6ad0ff		{gput}°
+t	0	14	c	mid:1	ffffff		{gpu}%
+part	date	97	46	0
+q	-12	-2	24	25	0a0c1e
+t	0	0	c	tiny:1	ffb04a		{day}
+t	0	7	c	tiny:1	ffffff		{dd}
+t	0	14	c	tiny:1	ffb04a		{mon}
+art	ألعاب/غزاة الفضاء
+part	time	60	66	1
+t	0	0	c	Press Start 2P:16	3a56c8-6a3ac8		{hh}:{mm}
+part	cpu	3	84	1
+t	0	0	l	tiny:1	5ae08a		CPU {cput}°
+t	0	8	l	Press Start 2P:8	ffffff		{cpu}%
+part	gpu	117	84	1
+t	0	0	r	tiny:1	ff7ab8		GPU {gput}°
+t	0	8	r	Press Start 2P:8	ffffff		{gpu}%
+part	date	60	2	0
+t	0	0	c	tiny:1	ffb04a		{day} {d} {mon}
+art	ألعاب/فارس الدنجن
+part	time	60	12	1
+t	0	0	c	mid:1	d8cce8-9a8cb4	o=14101c	{hh}:{mm}
+part	cpu	23	53	1
+p	-20	0	blue1	blue0	cpu
+t	-4	0	l	tiny:1	ffb46a	o=14101c	CPU {cput}°
+t	-4	8	l	mid:1	ffffff	o=14101c	{cpu}%
+part	gpu	92	60	1
+p	-20	0	red1	red0	gpu
+t	-4	0	l	tiny:1	ffb46a	o=14101c	GPU {gput}°
+t	-4	8	l	mid:1	ffffff	o=14101c	{gpu}%
+part	date	93	5	0
+t	0	0	c	tiny:1	b8a8d0	o=14101c	{day} {d} {mon}
+art	ألعاب/مكعبات
+part	time	106	8	1
+q	-12	-3	24	24	5a46b0
+q	-11	-2	22	22	0c0822
+t	0	0	c	Press Start 2P:8	5ad8ff		{hh}
+t	0	10	c	Press Start 2P:8	ffd84a		{mm}
+part	cpu	106	38	1
+q	-12	-3	24	28	5a46b0
+q	-11	-2	22	26	0c0822
+t	0	0	c	tiny:1	9a8ae8		CPU
+t	0	7	c	tiny:1	ffffff		{cput}°
+t	0	14	c	mid:1	7aff9a		{cpu}%
+part	gpu	106	72	1
+q	-12	-3	24	28	5a46b0
+q	-11	-2	22	26	0c0822
+t	0	0	c	tiny:1	9a8ae8		GPU
+t	0	7	c	tiny:1	ffffff		{gput}°
+t	0	14	c	mid:1	ff8a5a		{gpu}%
+part	date	13	40	0
+q	-12	-3	24	26	5a46b0
+q	-11	-2	22	24	0c0822
+t	0	0	c	tiny:1	9a8ae8		{day}
+t	0	7	c	tiny:1	ffffff		{dd}
+t	0	14	c	tiny:1	ff7ad8		{mon}
+art	ألعاب/منصات
+part	time	52	12	1
+t	0	0	c	Press Start 2P:8	ffffff-ffe27a	o=1f4a8a	{hh}:{mm}
+part	cpu	30	101	1
+i	-21	13	6	0	7	cpu	coin1	coin0
+t	-27	4	l	tiny:1	ffe27a	o=4a2814	CPU
+e	25	2	r	mid:1	ffffff	tiny:1	ffcf7a	o=4a2814	cpu
+part	gpu	90	101	1
+i	-21	13	6	0	7	gpu	coin1	coin0
+t	-27	4	l	tiny:1	ffe27a	o=4a2814	GPU
+e	25	2	r	mid:1	ffffff	tiny:1	ffcf7a	o=4a2814	gpu
+part	date	52	24	0
+t	0	0	c	tiny:1	ffffff	o=1f4a8a	{day} {d} {mon}
+art	إيسبورت/قنجي وهانزو
+part	time	34	4	1
+t	0	0	c	mid:1	ffffff-ffd0e4	s=3c2a70	{hh}:{mm}
+part	cpu	28	110	1
+t	-25	3	l	tiny:1	ffb0c8	o=1c1030	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	d8ff5a	o=1c1030	cpu
+part	gpu	92	110	1
+t	-25	3	l	tiny:1	ffb0c8	o=1c1030	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	d8ff5a	o=1c1030	gpu
+part	date	82	5	0
+t	0	0	c	tiny:1	ffe0ec	s=3c2a70	{d} {mon}
+art	إيسبورت/روكيت ليق
+part	time	38	3	1
+s	-23	-3	board
+t	0	0	c	mid:1	ffd23e-ff9a3e		{hh}:{mm}
+part	cpu	74	98	1
+r	0	0	13	3	cpu	5ac8ff	1c5a34	135	270
+t	0	-3	c	tiny:1	ffffff	o=12381f	{cpu}%
+t	0	5	c	tiny:1	5ac8ff	o=12381f	{cput}°
+t	0	13	c	tiny:1	ffffff	o=12381f	CPU
+part	gpu	104	98	1
+r	0	0	13	3	gpu	ffb04a	1c5a34	135	270
+t	0	-3	c	tiny:1	ffffff	o=12381f	{gpu}%
+t	0	5	c	tiny:1	ffb04a	o=12381f	{gput}°
+t	0	13	c	tiny:1	ffffff	o=12381f	GPU
+part	date	38	18	0
+t	0	0	c	tiny:1	ffffff	o=1a1440	{day} {d} {mon}
+art	إيسبورت/فالورانت جيت
+part	time	22	4	1
+t	0	0	c	mid:1	2f6aa0	s=d8f4ff	{hh}:{mm}
+part	cpu	19	99	1
+t	-14	0	l	tiny:1	3a8ac0	s=ffffff	CPU
+t	14	0	r	tiny:1	3a8ac0	s=ffffff	{cput}°
+t	0	8	c	mid:1	1f4a74	s=ffffff	{cpu}%
+b	-14	19	28	1	r	0	cpu	3a8ac0	1f4a74	b8d8e8
+part	gpu	101	99	1
+t	-14	0	l	tiny:1	3a8ac0	s=ffffff	GPU
+t	14	0	r	tiny:1	3a8ac0	s=ffffff	{gput}°
+t	0	8	c	mid:1	1f4a74	s=ffffff	{gpu}%
+b	-14	19	28	1	r	0	gpu	3a8ac0	1f4a74	b8d8e8
+part	date	22	16	0
+t	0	0	c	tiny:1	2f6aa0	s=d8f4ff	{day} {d} {mon}
+art	إيسبورت/كاونتر سترايك
+part	time	2	2	1
+t	0	0	l	mid:1	ffe6a8		{hh}:{mm}
+part	cpu	2	106	1
+t	0	0	l	tiny:1	c8a868		CPU {cput}°
+t	0	7	l	tiny:1	ffe6a8		{cpu}%
+part	gpu	118	106	1
+t	0	0	r	tiny:1	c8a868		GPU {gput}°
+t	0	7	r	tiny:1	ffe6a8		{gpu}%
+part	date	118	2	0
+t	0	0	r	tiny:1	c8a868		{dd} {mon}
+art	تحت البحر
+part	time	60	108	1
+t	0	0	c	mid:1	8a6434	s=f4dca4	{hh}:{mm}
+part	cpu	36	70	1
+r	0	0	14	1	cpu	eaffff	3a8ab8	90	360
+q	-8	-9	3	1	ffffff
+q	-9	-8	1	2	ffffff
+t	0	-9	c	tiny:1	9adcf4	o=0c4a78	CPU
+t	0	-2	c	tiny:1	a8f0ff	o=0c4a78	{cput}°
+t	0	5	c	tiny:1	ffffff	o=0c4a78	{cpu}%
+part	gpu	70	70	1
+r	0	0	14	1	gpu	eaffff	3a8ab8	90	360
+q	-8	-9	3	1	ffffff
+q	-9	-8	1	2	ffffff
+t	0	-9	c	tiny:1	9adcf4	o=0c4a78	GPU
+t	0	-2	c	tiny:1	a8f0ff	o=0c4a78	{gput}°
+t	0	5	c	tiny:1	ffffff	o=0c4a78	{gpu}%
+part	date	60	5	0
+t	0	0	c	tiny:1	d8fbff	s=1672ab	{day} {d} {mon}
+art	صحراء وجمال
+part	time	82	8	1
+t	0	0	c	Press Start 2P:8	fff0c2-ffb46a	s=1b1746	{hh}:{mm}
+part	cpu	62	26	1
+t	-14	0	l	tiny:1	d08ab0	s=1b1746	CPU
+t	14	0	r	tiny:1	ffb46a	s=1b1746	{cput}°
+t	0	8	c	mid:1	fff0c2-ffb46a	s=1b1746	{cpu}%
+i	-13	20	4	0	7	cpu	moon1	moon0
+part	gpu	100	26	1
+t	-14	0	l	tiny:1	d08ab0	s=1b1746	GPU
+t	14	0	r	tiny:1	ffb46a	s=1b1746	{gput}°
+t	0	8	c	mid:1	fff0c2-ffb46a	s=1b1746	{gpu}%
+i	-13	20	4	0	7	gpu	moon1	moon0
+part	date	82	18	0
+t	0	0	c	tiny:1	d08ab0	s=1b1746	{day} {d} {mon}
+art	غروب ريترو
+part	time	60	5	1
+t	0	0	c	Press Start 2P:8	ffe66b-ff3d8b	g=ff4fd8	{hh}:{mm}
+part	cpu	19	24	1
+t	-14	0	l	tiny:1	ff5fd2	s=1f0a45	CPU
+t	14	0	r	tiny:1	35e0ff	s=1f0a45	{cput}°
+t	0	8	c	mid:1	ffe66b-ff5a8a	s=1f0a45	{cpu}%
+b	-14	19	28	2	r	3	cpu	ffe66b	ff3d8b	43116b
+part	gpu	101	24	1
+t	-14	0	l	tiny:1	ff5fd2	s=1f0a45	GPU
+t	14	0	r	tiny:1	35e0ff	s=1f0a45	{gput}°
+t	0	8	c	mid:1	ffe66b-ff5a8a	s=1f0a45	{gpu}%
+b	-14	19	28	2	r	3	gpu	ffe66b	ff3d8b	43116b
+part	date	60	16	0
+t	0	0	c	tiny:1	35e0ff	s=1f0a45	{day} {d} {mon}
+art	فضاء
+part	time	92	6	1
+t	0	0	c	mid:1	ffd9a0-e0736a	g=8f6bd1	{hh}:{mm}
+part	cpu	18	88	1
+r	0	0	14	1	cpu	b48be8	2c2450	-90	360
+t	0	-9	c	tiny:1	b48be8	o=0b0822	CPU
+t	0	-2	c	tiny:1	b48be8	o=0b0822	{cput}°
+t	0	5	c	tiny:1	ffffff	o=0b0822	{cpu}%
+part	gpu	102	88	1
+r	0	0	14	1	gpu	f7a86b	2c2450	-90	360
+t	0	-9	c	tiny:1	f7a86b	o=0b0822	GPU
+t	0	-2	c	tiny:1	f7a86b	o=0b0822	{gput}°
+t	0	5	c	tiny:1	ffffff	o=0b0822	{gpu}%
+part	ram	60	104	0
+t	0	0	c	tiny:1	b48be8		RAM {ram}%
+part	date	92	18	0
+t	0	0	c	tiny:1	b48be8		{day} {d} {mon}
+art	كوخ وثلج
+part	time	60	3	1
+t	0	0	c	mid:1	9ad4ff	o=0b1733,c=ffffff	{hh}:{mm}
+part	cpu	24	102	0
+t	-14	0	l	tiny:1	6a88c0		CPU
+t	14	0	r	tiny:1	5a8ad8		{cput}°
+t	0	8	c	mid:1	3a5a96		{cpu}%
+part	gpu	96	102	0
+t	-14	0	l	tiny:1	6a88c0		GPU
+t	14	0	r	tiny:1	5a8ad8		{gput}°
+t	0	8	c	mid:1	3a5a96		{gpu}%
+part	date	60	99	1
+s	-19	0	plank
+t	0	4	c	tiny:1	fff0d0	s=3a2214	{day} {dd}
+t	0	12	c	tiny:1	ffd08a	s=3a2214	{mon}
+art	قطة وقمر
+part	time	39	11	1
+t	0	0	c	mid:1	fff1c4-ffd75e	g=8a8ad8	{hh}:{mm}
+part	cpu	30	100	0
+t	0	0	c	tiny:1	b08aa0	s=20141c	CPU
+e	0	8	c	mid:1	ffe9a0	tiny:1	ffb07a	s=20141c	cpu
+part	gpu	90	100	0
+t	0	0	c	tiny:1	b08aa0	s=20141c	GPU
+e	0	8	c	mid:1	ffe9a0	tiny:1	ffb07a	s=20141c	gpu
+part	date	39	23	0
+t	0	0	c	tiny:1	c8c0f0	s=111438	{day} {d} {mon}
+art	مدينة ومطر
+part	time	38	10	1
+t	0	0	c	mid:1	f5e6c8-ff9ad0	g=ff4fa3	{hh}:{mm}
+part	cpu	27	101	1
+t	0	0	c	tiny:1	ff6ab8	o=0c0a1e	CPU
+e	0	8	c	mid:1	ffc95e	tiny:1	4fe3ff	o=0c0a1e	cpu
+part	gpu	93	101	1
+t	0	0	c	tiny:1	ff6ab8	o=0c0a1e	GPU
+e	0	8	c	mid:1	ffc95e	tiny:1	4fe3ff	o=0c0a1e	gpu
+part	date	38	23	0
+t	0	0	c	tiny:1	b8a0e0	s=0b0a24	{day} {d} {mon}
+art	نار المخيم
+part	time	60	12	1
+t	0	0	c	Press Start 2P:8	fff3b0-ff7a1f	g=ff7a1f	{hh}:{mm}
+part	cpu	27	30	1
+t	0	0	c	tiny:1	7a9ac8	s=070d22	CPU
+e	0	8	c	mid:1	ffe0a0	tiny:1	ff9a4a	s=070d22	cpu
+i	-13	19	5	0	5	cpu	fire1	fire0
+part	gpu	93	30	1
+t	0	0	c	tiny:1	7a9ac8	s=070d22	GPU
+e	0	8	c	mid:1	ffe0a0	tiny:1	ff9a4a	s=070d22	gpu
+i	-13	19	5	0	5	gpu	fire1	fire0
+part	date	60	24	0
+t	0	0	c	tiny:1	9ab4d8	s=070d22	{day} {d} {mon}
+art	ستايل/إيكولايزر RGB
+part	time	24	1	0
+t	0	0	c	mid:1	5affd0-8a6aff		{hh}:{mm}
+part	cpu	30	107	1
+t	-25	3	l	tiny:1	7aff5a		CPU
+e	26	0	r	mid:1	ffffff	tiny:1	5affd0		cpu
+b	-26	10	52	2	r	3	cpu	7aff5a	5ab8ff	1c1c2a
+part	gpu	90	107	1
+t	-25	3	l	tiny:1	ff5ad0		GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffd23e		gpu
+b	-26	10	52	2	r	3	gpu	ff5ad0	ffd23e	1c1c2a
+part	date	92	3	0
+t	0	0	c	tiny:1	8a8aa8		{day} {d} {mon}
+art	ستايل/ساموراي
+part	time	60	101	1
+t	0	0	c	mid:1	f6dcb4	s=1a0a14	{hh}:{mm}
+part	cpu	15	40	0
+t	-14	0	l	tiny:1	a85a4a		CPU
+t	14	0	r	tiny:1	c8404a		{cput}°
+t	0	8	c	mid:1	8a2030		{cpu}%
+i	-13	20	4	0	7	cpu	petal1	petal0
+part	gpu	100	8	1
+t	-14	0	l	tiny:1	a85a4a		GPU
+t	14	0	r	tiny:1	c8404a		{gput}°
+t	0	8	c	mid:1	8a2030		{gpu}%
+i	-13	20	4	0	7	gpu	petal1	petal0
+part	date	60	113	0
+t	0	0	c	tiny:1	d88a7a	s=1a0a14	{day} {d} {mon}
+art	ستايل/سايبربانك
+part	time	60	5	1
+q	-21	-4	42	17	4fe3ff
+q	-20	-3	40	15	0a1020
+t	0	0	c	mid:1	eaffff	g=4fe3ff	{hh}:{mm}
+part	cpu	19	92	1
+q	-17	-4	34	24	ffb04a
+q	-16	-3	32	22	0c0818
+t	-14	0	l	tiny:1	ffb04a	g=ffb04a	CPU
+t	14	0	r	tiny:1	ffb04a	g=ffb04a	{cput}°
+t	0	8	c	mid:1	ffffff	g=ffb04a	{cpu}%
+part	gpu	101	92	1
+q	-17	-4	34	24	ff4fa3
+q	-16	-3	32	22	0c0818
+t	-14	0	l	tiny:1	ff4fa3	g=ff4fa3	GPU
+t	14	0	r	tiny:1	ff4fa3	g=ff4fa3	{gput}°
+t	0	8	c	mid:1	ffffff	g=ff4fa3	{gpu}%
+part	date	60	22	0
+t	0	0	c	tiny:1	4fe3ff	o=0a0818	{day} {d} {mon}
+art	ستايل/سيت أب RGB
+part	time	103	5	1
+s	-15	-4	led
+t	0	0	c	tiny:1	ff4a5a	g=ff2a3a	{hh}:{mm}
+part	cpu	31	52	1
+q	-14	-1	28	30	0c1020
+t	0	1	c	tiny:1	7a88a8		CPU
+t	0	8	c	tiny:1	5affd0		{cput}°
+t	0	15	c	tiny:1	ffffff		{cpu}%
+b	-11	23	22	3	r	3	cpu	5affd0	ffffff	242c44
+part	gpu	58	52	1
+q	-14	-1	28	30	0c1020
+t	0	1	c	tiny:1	7a88a8		GPU
+t	0	8	c	tiny:1	ff5ad0		{gput}°
+t	0	15	c	tiny:1	ffffff		{gpu}%
+b	-11	23	22	3	r	3	gpu	ff5ad0	ffffff	242c44
+part	date	103	18	1
+s	-11	0	page
+t	0	2	c	tiny:1	ffffff		{mon}
+t	0	12	c	Press Start 2P:8	2a2440		{dd}
+art	ستايل/كود أخضر
+part	time	60	38	1
+q	-44	-5	88	24	c8000a04
+t	0	0	c	Press Start 2P:16	eaffea-3aff6a	g=2aff5a	{hh}:{mm}
+part	cpu	31	64	1
+q	-24	-3	48	24	c8000a04
+t	0	0	c	tiny:1	2ab04a		CPU
+e	0	8	c	mid:1	b8ffc8	tiny:1	5aff8a		cpu
+part	gpu	89	64	1
+q	-24	-3	48	24	c8000a04
+t	0	0	c	tiny:1	2ab04a		GPU
+e	0	8	c	mid:1	b8ffc8	tiny:1	5aff8a		gpu
+part	ram	60	92	0
+q	-24	-3	48	11	c8000a04
+t	0	0	c	tiny:1	5aff8a		RAM {ram}%
+part	date	60	24	0
+q	-30	-3	60	11	c8000a04
+t	0	0	c	tiny:1	5aff8a		{day} {d} {mon}
+art	سيارات/تطعيس
+part	time	38	8	1
+t	0	0	c	Press Start 2P:8	ffffff	s=2a6ab8	{hh}:{mm}
+part	cpu	28	105	1
+t	-25	3	l	tiny:1	5a3418	s=8a5428	CPU
+e	26	0	r	mid:1	fff0d0	tiny:1	ffd08a	s=8a5428	cpu
+b	-26	10	52	2	r	4	cpu	fff0d0	ff8a3a	9a6430
+part	gpu	92	105	1
+t	-25	3	l	tiny:1	5a3418	s=8a5428	GPU
+e	26	0	r	mid:1	fff0d0	tiny:1	ffd08a	s=8a5428	gpu
+b	-26	10	52	2	r	4	gpu	fff0d0	ff8a3a	9a6430
+part	date	38	20	0
+t	0	0	c	tiny:1	eaf6ff	s=2a6ab8	{day} {d} {mon}
+art	سيارات/سباق الليل
+part	time	80	5	1
+t	0	0	c	mid:1	ff5a6a-ffb04a	g=ff2a4a	{hh}:{mm}
+part	cpu	29	107	1
+q	-28	-2	56	14	d80a0a1a
+t	-25	3	l	tiny:1	ff5a6a		CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffb04a		cpu
+b	-26	9	52	1	r	0	cpu	a8f03a	ff3a4a	2a2a4a
+part	gpu	91	107	1
+q	-28	-2	56	14	d80a0a1a
+t	-25	3	l	tiny:1	ff5a6a		GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffb04a		gpu
+b	-26	9	52	1	r	0	gpu	a8f03a	ff3a4a	2a2a4a
+part	date	80	17	0
+t	0	0	c	tiny:1	8a90d0		{day} {d} {mon}
+art	سيارات/طريق الغروب
+part	time	60	7	1
+t	0	0	c	Press Start 2P:8	fff2a0-ffb03e	s=5a1060	{hh}:{mm}
+part	cpu	18	26	1
+t	-14	0	l	tiny:1	ffb0c0	s=6a1458	CPU
+t	14	0	r	tiny:1	ffd0a0	s=6a1458	{cput}°
+t	0	8	c	mid:1	ffe66b-ffae4a	s=6a1458	{cpu}%
+part	gpu	102	26	1
+t	-14	0	l	tiny:1	ffb0c0	s=6a1458	GPU
+t	14	0	r	tiny:1	ffd0a0	s=6a1458	{gput}°
+t	0	8	c	mid:1	ffe66b-ffae4a	s=6a1458	{gpu}%
+part	date	60	18	0
+t	0	0	c	tiny:1	ffd0a0	s=6a1458	{day} {d} {mon}
+art	سيارات/كراج تعديل
+part	time	59	34	1
+q	-20	-4	40	17	2d7ae0
+q	-19	-3	38	15	0c1426
+t	0	0	c	mid:1	bfe0ff	g=2d8aff	{hh}:{mm}
+part	cpu	29	106	1
+t	-25	3	l	tiny:1	ff4fa3	o=141a26	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	5ab0ff	o=141a26	cpu
+b	-26	10	52	3	r	4	cpu	2d8aff	ff4fa3	1c2434
+part	gpu	91	106	1
+t	-25	3	l	tiny:1	ff4fa3	o=141a26	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	5ab0ff	o=141a26	gpu
+b	-26	10	52	3	r	4	gpu	2d8aff	ff4fa3	1c2434
+part	date	59	52	0
+t	0	0	c	tiny:1	ff4fa3	o=141a26	{day} {d} {mon}
+art	قصص/إلدن رينق
+part	time	27	5	1
+t	0	0	c	Pirata One:19	fff2b8-e0a83a	s=1a1a38	{hh}:{mm}
+part	cpu	30	105	1
+t	-25	3	l	tiny:1	c89a4a		CPU
+e	26	0	r	mid:1	fff2b8	tiny:1	f5c84a		cpu
+q	-26	10	52	4	8a6a2a
+b	-25	11	50	2	r	0	cpu	3a8a6a	8ae0a0	14101a
+part	gpu	90	105	1
+t	-25	3	l	tiny:1	c89a4a		GPU
+e	26	0	r	mid:1	fff2b8	tiny:1	f5c84a		gpu
+q	-26	10	52	4	8a6a2a
+b	-25	11	50	2	r	0	gpu	b83a34	f08a5a	14101a
+part	date	27	21	0
+t	0	0	c	tiny:1	e8c878	s=1a1a38	{d} {mon}
+art	قصص/الزرافة
+part	time	38	4	1
+t	0	0	c	mid:1	8a5428	s=fff0cc	{hh}:{mm}
+part	cpu	31	105	1
+t	-25	3	l	tiny:1	5f5a50	s=b8b0a0	CPU
+e	26	0	r	mid:1	3f3b34	tiny:1	6a4a2a	s=b8b0a0	cpu
+i	-25	10	6	0	9	cpu	pad1	pad0
+part	gpu	89	105	1
+t	-25	3	l	tiny:1	5f5a50	s=b8b0a0	GPU
+e	26	0	r	mid:1	3f3b34	tiny:1	6a4a2a	s=b8b0a0	gpu
+i	-25	10	6	0	9	gpu	pad1	pad0
+part	date	38	16	0
+t	0	0	c	tiny:1	a8744a		{day} {d} {mon}
+art	قصص/جون وداتش
+part	time	102	3	1
+t	0	0	c	mid:1	3a4a64	s=dce8f2	{hh}:{mm}
+part	cpu	22	97	1
+t	-14	0	l	tiny:1	93a4ba	s=1f2634	CPU
+t	14	0	r	tiny:1	b8d0e4	s=1f2634	{cput}°
+t	0	8	c	mid:1	f2f7fb	s=1f2634	{cpu}%
+part	gpu	64	101	1
+t	-14	0	l	tiny:1	93a4ba	s=1f2634	GPU
+t	14	0	r	tiny:1	b8d0e4	s=1f2634	{gput}°
+t	0	8	c	mid:1	f2f7fb	s=1f2634	{gpu}%
+part	date	102	15	0
+t	0	0	c	tiny:1	4a5c78		{d} {mon}
+art	قصص/ريد ديد غروب
+part	time	60	12	1
+t	0	0	c	mid:1	fff2b8-ffb03e	s=5a1f3a	{hh}:{mm}
+part	cpu	20	14	1
+t	-14	0	l	tiny:1	ffb07a	s=6a1f2a	CPU
+t	14	0	r	tiny:1	fff2b8	s=6a1f2a	{cput}°
+t	0	8	c	mid:1	ffe08a-ff9a3e	s=6a1f2a	{cpu}%
+part	gpu	100	14	1
+t	-14	0	l	tiny:1	ffb07a	s=6a1f2a	GPU
+t	14	0	r	tiny:1	fff2b8	s=6a1f2a	{gput}°
+t	0	8	c	mid:1	ffe08a-ff9a3e	s=6a1f2a	{gpu}%
+part	date	60	107	0
+t	0	0	c	tiny:1	f5832e		{day} {d} {mon}
+art	قصص/شبح تسوشيما
+part	time	21	5	1
+t	0	0	c	mid:1	7a2420	s=fbd08c	{hh}:{mm}
+part	cpu	15	44	0
+t	0	0	c	tiny:1	8a4a34		CPU
+t	0	7	c	tiny:1	a83428		{cput}°
+t	0	14	c	mid:1	5a1c18		{cpu}%
+i	-9	24	4	0	5	cpu	leaf1	leaf0
+part	gpu	88	56	1
+t	0	0	c	tiny:1	8a4a34		GPU
+t	0	7	c	tiny:1	a83428		{gput}°
+t	0	14	c	mid:1	5a1c18		{gpu}%
+i	-9	24	4	0	5	gpu	leaf1	leaf0
+part	date	21	17	0
+t	0	0	c	tiny:1	9a4a2c		{day} {d} {mon}
+art	قصص/آرثر وجون في المطر
+part	time	54	62	1
+t	0	0	c	mid:1	e8f6fa-8fc4d4	s=0a1218	{hh}:{mm}
+part	cpu	54	76	1
+t	-14	0	l	tiny:1	7fb0c0	s=0a1218	CPU
+t	14	0	r	tiny:1	ffc890	s=0a1218	{cput}°
+t	0	8	c	mid:1	e8f6fa-a4ccd8	s=0a1218	{cpu}%
+part	gpu	54	96	1
+t	-14	0	l	tiny:1	7fb0c0	s=0a1218	GPU
+t	14	0	r	tiny:1	ffc890	s=0a1218	{gput}°
+t	0	8	c	mid:1	e8f6fa-a4ccd8	s=0a1218	{gpu}%
+part	date	20	111	0
+t	0	0	c	tiny:1	9cc4d0	o=0a1218	{d} {mon}
+art	قصص/ياكوزا كيريو وماجيما
+part	time	17	3	1
+t	0	0	c	mid:1	ff7aa8	g=ff2a6a	{hh}:{mm}
+part	cpu	28	111	1
+t	-25	3	l	tiny:1	4ae0ff	o=0a0714	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffd23a	o=0a0714	cpu
+part	gpu	92	111	1
+t	-25	3	l	tiny:1	4ae0ff	o=0a0714	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffd23a	o=0a0714	gpu
+part	date	17	14	0
+t	0	0	c	tiny:1	4ae0ff	o=0a0714	{d} {mon}
+art	قصص/كريتوس وأتريوس
+part	time	60	2	1
+t	0	0	c	mid:1	eafaff-8ae0ff	o=0c1230	{hh}:{mm}
+part	cpu	22	102	1
+t	-14	0	l	tiny:1	d85a5a	s=0c1a2c	CPU
+t	14	0	r	tiny:1	8ae0ff	s=0c1a2c	{cput}°
+t	0	8	c	mid:1	f4fbff-a8dcf4	s=0c1a2c	{cpu}%
+part	gpu	99	102	1
+t	-14	0	l	tiny:1	d85a5a	s=0c1a2c	GPU
+t	14	0	r	tiny:1	8ae0ff	s=0c1a2c	{gput}°
+t	0	8	c	mid:1	f4fbff-a8dcf4	s=0c1a2c	{gpu}%
+part	date	60	112	0
+t	0	0	c	tiny:1	8ac4d0	s=0c1a2c	{day} {d} {mon}
+art	قصص/هولو نايت
+part	time	102	50	1
+t	0	0	c	mid:1	f4fdff	g=bff4ff	{hh}:{mm}
+part	cpu	25	101	1
+t	0	0	c	tiny:1	5a8498		CPU
+e	0	8	c	mid:1	eef6fa	tiny:1	9ad8ea		cpu
+part	gpu	95	101	1
+t	0	0	c	tiny:1	5a8498		GPU
+e	0	8	c	mid:1	eef6fa	tiny:1	9ad8ea		gpu
+part	date	60	109	0
+t	0	0	c	tiny:1	7aa4b8		{dd} {mon}
+art	قوطي/جمجمة وشموع
+part	time	60	2	1
+t	0	0	c	UnifrakturCook:17	f0e4c8-b8a488	o=140a14	{hh}:{mm}
+part	cpu	17	14	1
+t	-14	0	l	tiny:1	a82a3c	o=140a14	CPU
+t	14	0	r	tiny:1	ff5a6a	o=140a14	{cput}°
+t	0	8	c	mid:1	e8dcc0	o=140a14	{cpu}%
+b	-13	20	26	2	r	0	cpu	a81c30	ffb04a	2a141e
+part	gpu	103	14	1
+t	-14	0	l	tiny:1	a82a3c	o=140a14	GPU
+t	14	0	r	tiny:1	ff5a6a	o=140a14	{gput}°
+t	0	8	c	mid:1	e8dcc0	o=140a14	{gpu}%
+b	-13	20	26	2	r	0	gpu	a81c30	ffb04a	2a141e
+part	date	60	89	0
+q	-20	0	40	9	3a1a22
+t	0	2	c	tiny:1	d9a84a		{d} {mon}
+art	قوطي/قلعة وخفافيش
+part	time	60	1	1
+t	0	0	c	Pirata One:19	ffd0a0-ff6a3a	g=ff3a1a	{hh}:{mm}
+part	cpu	24	101	1
+t	-14	0	l	tiny:1	b83a2c	o=140408	CPU
+t	14	0	r	tiny:1	ff9a5a	o=140408	{cput}°
+t	0	8	c	mid:1	ffc8a0-ff6a3a	o=140408	{cpu}%
+part	gpu	96	101	1
+t	-14	0	l	tiny:1	b83a2c	o=140408	GPU
+t	14	0	r	tiny:1	ff9a5a	o=140408	{gput}°
+t	0	8	c	mid:1	ffc8a0-ff6a3a	o=140408	{gpu}%
+part	date	60	110	0
+t	0	0	c	tiny:1	d85a3a	o=140408	{day} {d} {mon}
+art	قوطي/كاتدرائية
+part	time	60	104	1
+t	0	0	c	UnifrakturCook:17	ffe0a0-c8904a	o=0c0814	{hh}:{mm}
+part	cpu	15	40	1
+p	-11	0	glass1	glass0	cpu
+q	-11	11	22	23	d80a0810
+t	0	13	c	tiny:1	c8a8ff		CPU
+t	0	20	c	tiny:1	ffd98a		{cput}°
+t	0	27	c	tiny:1	ffffff		{cpu}%
+part	gpu	105	40	1
+p	-11	0	glass1	glass0	gpu
+q	-11	11	22	23	d80a0810
+t	0	13	c	tiny:1	c8a8ff		GPU
+t	0	20	c	tiny:1	ffd98a		{gput}°
+t	0	27	c	tiny:1	ffffff		{gpu}%
+part	date	60	68	0
+t	0	0	c	tiny:1	ffd98a	o=0c0814	{d} {mon}
+art	قوطي/مقبرة
+part	time	36	6	1
+t	0	0	c	Pirata One:19	e0ffe0-7ad0a0	g=5affa0	{hh}:{mm}
+part	cpu	20	86	1
+s	-16	0	grave
+t	0	6	c	tiny:1	2c3836	s=95a49f	CPU
+t	0	14	c	tiny:1	1f5a3c	s=95a49f	{cput}°
+t	0	22	c	tiny:1	141c1a	s=95a49f	{cpu}%
+part	gpu	100	86	1
+s	-16	0	grave
+t	0	6	c	tiny:1	2c3836	s=95a49f	GPU
+t	0	14	c	tiny:1	1f5a3c	s=95a49f	{gput}°
+t	0	22	c	tiny:1	141c1a	s=95a49f	{gpu}%
+part	date	60	111	0
+t	0	0	c	tiny:1	9ad8b0	o=0a1412	{day} {d} {mon}
+art	كيوت/ضفدع ومطر
+part	time	62	18	1
+t	0	0	c	mid:1	d8ffc0	s=1f6a3c	{hh}:{mm}
+part	cpu	14	58	0
+t	0	0	c	tiny:1	9af06a	o=1f4a46	CPU
+t	0	7	c	tiny:1	ffb0a0	o=1f4a46	{cput}°
+t	0	14	c	mid:1	f2f6c8	o=1f4a46	{cpu}%
+i	-11	24	6	0	4	cpu	pad1	pad0
+part	gpu	106	58	0
+t	0	0	c	tiny:1	9af06a	o=1f4a46	GPU
+t	0	7	c	tiny:1	ffb0a0	o=1f4a46	{gput}°
+t	0	14	c	mid:1	f2f6c8	o=1f4a46	{gpu}%
+i	-11	24	6	0	4	gpu	pad1	pad0
+part	date	60	113	0
+t	0	0	c	tiny:1	c8f0d8	s=1a4a58	{day} {d} {mon}
+art	كيوت/قنجي وميرسي
+part	time	60	3	1
+t	0	0	c	mid:1	ffffff-ffc0d8	s=5a2a6a	{hh}:{mm}
+part	cpu	29	103	1
+e	26	0	r	mid:1	ffffff	tiny:1	ffd0a8	s=2c1a3c	cpu
+t	-25	3	l	tiny:1	ff9ac0	s=2c1a3c	CPU
+i	-20	10	4	0	10	cpu	heart1	heart0
+part	gpu	91	103	1
+e	26	0	r	mid:1	ffffff	tiny:1	ffd0a8	s=2c1a3c	gpu
+t	-25	3	l	tiny:1	ff9ac0	s=2c1a3c	GPU
+i	-20	10	4	0	10	gpu	heart1	heart0
+part	date	23	5	0
+t	0	0	c	tiny:1	f0c8e8	s=5a2a6a	{day} {d} {mon}
+art	كيوت/كابيبارا
+part	time	34	6	1
+t	0	0	c	mid:1	fff1cf-ffb46a	s=16213e	{hh}:{mm}
+part	cpu	20	85	0
+t	-14	0	l	tiny:1	c8f4f4	s=1f6a78	CPU
+t	14	0	r	tiny:1	ffe0a0	s=1f6a78	{cput}°
+t	0	8	c	mid:1	ffffff	s=1f6a78	{cpu}%
+part	gpu	20	102	0
+t	-14	0	l	tiny:1	c8f4f4	s=1f6a78	GPU
+t	14	0	r	tiny:1	ffe0a0	s=1f6a78	{gput}°
+t	0	8	c	mid:1	ffffff	s=1f6a78	{gpu}%
+part	date	34	18	0
+t	0	0	c	tiny:1	b8d0ea	s=16213e	{day} {d} {mon}
+art	كيوت/هيلو كيتي
+part	time	60	2	1
+t	0	0	c	mid:1	ff3048	o=ffffff	{hh}:{mm}
+part	cpu	18	98	0
+t	-14	0	l	tiny:1	3a2030	o=ffffff	CPU
+t	14	0	r	tiny:1	ff7aa0	o=ffffff	{cput}°
+t	0	8	c	mid:1	ff3048	o=ffffff	{cpu}%
+part	gpu	102	98	0
+t	-14	0	l	tiny:1	3a2030	o=ffffff	GPU
+t	14	0	r	tiny:1	ff7aa0	o=ffffff	{gput}°
+t	0	8	c	mid:1	ff3048	o=ffffff	{gpu}%
+part	date	60	112	0
+t	0	0	c	tiny:1	ff5a8a	o=ffffff	{day} {d} {mon}
+art	عوالم/غرفة الكريسماس
+part	time	101	5	1
+s	-15	-4	led
+t	0	0	c	tiny:1	7aff8a	g=3aff5a	{hh}:{mm}
+part	date	23	1	1
+s	-19	0	wallcal
+t	0	7	c	tiny:1	ffffff		{mon} {d}
+m	-17	16	5	4	tiny:0	d8cbb0	e0a0a0	c8303c	ffffff
+part	cpu	77	99	0
+s	-13	-10	giftg
+t	0	2	c	tiny:1	ffe08a	s=3a1420	CPU
+t	-1	9	c	tiny:1	ffffff	s=3a1420	{cpu}%
+t	0	-17	c	tiny:1	ffe08a	o=3a1420	{cput}°
+part	gpu	105	99	0
+s	-13	-10	giftr
+t	0	2	c	tiny:1	ffe8c8	s=3a1420	GPU
+t	-1	9	c	tiny:1	ffffff	s=3a1420	{gpu}%
+t	0	-17	c	tiny:1	ffe8c8	o=3a1420	{gput}°
+art	عوالم/مقاتلين النيون
+part	time	60	2	1
+t	0	0	c	mid:1	ffffff-ff9ad0	g=ff4f8a	{hh}:{mm}
+part	cpu	30	109	1
+t	-25	3	l	tiny:1	22e0d0	o=0c0820	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffd23e	o=0c0820	cpu
+part	gpu	90	109	1
+t	-25	3	l	tiny:1	ff5a6a	o=0c0820	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffd23e	o=0c0820	gpu
+part	date	60	13	0
+t	0	0	c	tiny:1	4fe3ff	o=0c0820	{day} {d} {mon}
+art	عوالم/جزيرة المكعبات
+part	time	84	6	1
+t	0	0	c	Press Start 2P:8	ffffff	o=2a5a9a	{hh}:{mm}
+part	cpu	26	100	1
+e	0	8	c	mid:1	2a5a9a	tiny:1	e0762a	s=ffffff	cpu
+t	-13	0	c	tiny:1	5a94cc	s=ffffff	CPU
+i	-3	1	5	0	5	cpu	cube1	cube0
+part	gpu	94	100	1
+e	0	8	c	mid:1	2a5a9a	tiny:1	e0762a	s=ffffff	gpu
+t	-13	0	c	tiny:1	5a94cc	s=ffffff	GPU
+i	-3	1	5	0	5	gpu	cube1	cube0
+part	date	84	18	0
+t	0	0	c	tiny:1	ffffff	s=3a74b8	{day} {d} {mon}
+art	عوالم/برج الساحر
+part	time	60	108	1
+t	0	0	c	mid:1	fff0b0-e0b84a	g=d07aff	{hh}:{mm}
+part	cpu	19	7	1
+p	-18	1	green1	green0	cpu
+t	-2	0	l	tiny:1	b8a0e0	o=181024	CPU
+t	-2	7	l	tiny:1	ffcf7a	o=181024	{cput}°
+t	-2	14	l	tiny:1	ffffff	o=181024	{cpu}%
+part	gpu	101	7	1
+p	-18	1	red1	red0	gpu
+t	-2	0	l	tiny:1	b8a0e0	o=181024	GPU
+t	-2	7	l	tiny:1	ffcf7a	o=181024	{gput}°
+t	-2	14	l	tiny:1	ffffff	o=181024	{gpu}%
+part	date	60	1	0
+t	0	0	c	tiny:1	b8a0e0	o=181024	{day} {d} {mon}
+art	عوالم/سفينة القراصنة
+part	time	18	4	1
+t	0	0	c	mid:1	f4f0d8-8ac8e0	s=0a1430	{hh}:{mm}
+part	cpu	24	98	1
+s	-19	0	plank
+t	-16	4	l	tiny:1	ffcf8a	s=3a2214	CPU
+t	17	4	r	tiny:1	ffb07a	s=3a2214	{cput}°
+t	0	10	c	mid:1	fff4dc	s=3a2214	{cpu}%
+part	gpu	96	98	1
+s	-19	0	plank
+t	-16	4	l	tiny:1	ffcf8a	s=3a2214	GPU
+t	17	4	r	tiny:1	ffb07a	s=3a2214	{gput}°
+t	0	10	c	mid:1	fff4dc	s=3a2214	{gpu}%
+part	date	102	4	0
+t	0	0	c	tiny:1	b8d4ea	s=0a1430	{d} {mon}
+art	عوالم/رائد فضاء
+part	time	28	8	1
+t	0	0	c	mid:1	eafaff-6ab8ff	g=3a8aff	{hh}:{mm}
+part	cpu	28	101	1
+q	-27	-3	55	20	d80c1430
+t	-25	3	l	tiny:1	6ab8ff		CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ff8a3a		cpu
+b	-21	10	42	4	r	3	cpu	6ab8ff	ff8a3a	24305a
+part	gpu	92	101	1
+q	-27	-3	55	20	d80c1430
+t	-25	3	l	tiny:1	6ab8ff		GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ff8a3a		gpu
+b	-21	10	42	4	r	3	gpu	6ab8ff	ff8a3a	24305a
+part	date	28	20	0
+t	0	0	c	tiny:1	8aa8d8		{day} {d} {mon}
+art	عوالم/المحقق والمطر
+part	time	27	5	1
+t	0	0	c	mid:1	f0e6c8	s=05070a	{hh}:{mm}
+part	cpu	29	109	1
+t	-25	3	l	tiny:1	8a98a4	o=080a0e	CPU
+e	26	0	r	mid:1	f0e6c8	tiny:1	d84a44	o=080a0e	cpu
+part	gpu	91	109	1
+t	-25	3	l	tiny:1	8a98a4	o=080a0e	GPU
+e	26	0	r	mid:1	f0e6c8	tiny:1	d84a44	o=080a0e	gpu
+part	date	27	17	0
+t	0	0	c	tiny:1	d84a44	s=05070a	{day} {d} {mon}
+art	عوالم/قطار الليل
+part	time	38	17	1
+t	0	0	c	mid:1	fff0cc-e8b0c0	s=141c44	{hh}:{mm}
+part	cpu	44	33	1
+t	-14	0	l	tiny:1	a8b8f0	s=1c2a50	CPU
+t	14	0	r	tiny:1	ffc07a	s=1c2a50	{cput}°
+t	0	8	c	mid:1	fff0cc	s=1c2a50	{cpu}%
+part	gpu	82	40	1
+t	-14	0	l	tiny:1	a8b8f0	s=1c2a50	GPU
+t	14	0	r	tiny:1	ffc07a	s=1c2a50	{gput}°
+t	0	8	c	mid:1	fff0cc	s=1c2a50	{gpu}%
+part	date	29	2	0
+t	0	0	c	tiny:1	ffd08a	s=4a241c	{day} {d} {mon}
+art	عوالم/محل الرامن
+part	time	60	27	1
+t	0	0	c	mid:1	fff0d0-ffcf7a	s=4a141c	{hh}:{mm}
+part	cpu	24	4	1
+t	0	0	c	tiny:1	b09ae0	s=141230	CPU
+e	0	8	c	mid:1	ffe8b0	tiny:1	ff8a4a	s=141230	cpu
+part	gpu	96	4	1
+t	0	0	c	tiny:1	b09ae0	s=141230	GPU
+e	0	8	c	mid:1	ffe8b0	tiny:1	ff8a4a	s=141230	gpu
+part	date	60	88	0
+t	0	0	c	tiny:1	ffcf8a	s=3a1c12	{day} {d} {mon}
+art	عوالم/روبوت وزهرة
+part	time	60	6	1
+t	0	0	c	mid:1	fffbe0-d8f0a0	s=1e4444	{hh}:{mm}
+part	cpu	24	94	1
+s	-18	0	peg
+t	-15	4	l	tiny:1	c8f0a0	s=3a2214	CPU
+t	16	4	r	tiny:1	ffb0a8	s=3a2214	{cput}°
+t	0	10	c	mid:1	fff4dc	s=3a2214	{cpu}%
+part	gpu	96	94	1
+s	-18	0	peg
+t	-15	4	l	tiny:1	c8f0a0	s=3a2214	GPU
+t	16	4	r	tiny:1	ffb0a8	s=3a2214	{gput}°
+t	0	10	c	mid:1	fff4dc	s=3a2214	{gpu}%
+part	date	60	18	0
+t	0	0	c	tiny:1	eaffd8	s=1e4444	{day} {d} {mon}
+art	عوالم/عربة في المطر
+part	time	22	35	1
+t	0	0	c	mid:1	ffe0a0-e8a04a	s=0a1020	{hh}:{mm}
+part	cpu	28	110	1
+t	-25	3	l	tiny:1	9ab0c8	o=0c1218	CPU
+e	26	0	r	mid:1	e8f0f8	tiny:1	ffb86a	o=0c1218	cpu
+part	gpu	92	110	1
+t	-25	3	l	tiny:1	9ab0c8	o=0c1218	GPU
+e	26	0	r	mid:1	e8f0f8	tiny:1	ffb86a	o=0c1218	gpu
+part	date	22	47	0
+t	0	0	c	tiny:1	a8bccc	s=0a1020	{d} {mon}
+art	عوالم/تنين المعبد
+part	time	57	25	1
+t	0	0	c	mid:1	a8202c	s=f6dca8	{hh}:{mm}
+part	cpu	28	111	1
+t	-25	3	l	tiny:1	ff7a6a	o=1c0812	CPU
+e	26	0	r	mid:1	ffe6b0	tiny:1	ffb03a	o=1c0812	cpu
+part	gpu	92	111	1
+t	-25	3	l	tiny:1	ff7a6a	o=1c0812	GPU
+e	26	0	r	mid:1	ffe6b0	tiny:1	ffb03a	o=1c0812	gpu
+part	date	57	37	0
+t	0	0	c	tiny:1	a8503c		{d} {mon}
+art	عوالم/وحش الجليد
+part	time	17	5	1
+t	0	0	c	mid:1	e8fcff-8ad4e8	s=0a1c28	{hh}:{mm}
+part	cpu	46	5	1
+t	-14	0	l	tiny:1	8ac8d4	s=0a1c28	CPU
+t	14	0	r	tiny:1	ffd23e	s=0a1c28	{cput}°
+t	0	8	c	mid:1	f0fcff-a8e0ee	s=0a1c28	{cpu}%
+part	gpu	78	5	1
+t	-14	0	l	tiny:1	8ac8d4	s=0a1c28	GPU
+t	14	0	r	tiny:1	ffd23e	s=0a1c28	{gput}°
+t	0	8	c	mid:1	f0fcff-a8e0ee	s=0a1c28	{gpu}%
+part	date	17	16	0
+t	0	0	c	tiny:1	9ad0d8	s=0a1c28	{d} {mon}
+art	عوالم/محطة الثلج
+part	time	28	4	1
+t	0	0	c	mid:1	ffffff	o=2a3a58	{hh}:{mm}
+part	cpu	28	17	1
+t	-25	3	l	tiny:1	ffb0a8	o=2a3a58	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffc86a	o=2a3a58	cpu
+part	gpu	28	28	1
+t	-25	3	l	tiny:1	ffb0a8	o=2a3a58	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffc86a	o=2a3a58	gpu
+part	date	102	5	0
+t	0	0	c	tiny:1	ffffff	o=2a3a58	{d} {mon}
+art	عوالم/سباق الحلوى
+part	time	60	3	1
+t	0	0	c	Press Start 2P:8	ffffff	o=d8407a	{hh}:{mm}
+part	cpu	42	39	1
+t	-14	0	l	tiny:1	ffffff	o=d8407a	CPU
+t	14	0	r	tiny:1	ffe45a	o=d8407a	{cput}°
+t	0	8	c	mid:1	ffffff	o=d8407a	{cpu}%
+part	gpu	78	39	1
+t	-14	0	l	tiny:1	ffffff	o=3a70d0	GPU
+t	14	0	r	tiny:1	ffe45a	o=3a70d0	{gput}°
+t	0	8	c	mid:1	ffffff	o=3a70d0	{gpu}%
+part	date	60	30	0
+t	0	0	c	tiny:1	d8407a		{d} {mon}
+art	عوالم/الميكا الأخير
+part	time	27	4	1
+t	0	0	c	mid:1	6affe0	g=2ad8b0	{hh}:{mm}
+part	cpu	18	17	1
+t	-14	0	l	tiny:1	ff9a5a	s=180c20	CPU
+t	14	0	r	tiny:1	6affe0	s=180c20	{cput}°
+t	0	8	c	mid:1	ffd8a0-ff9a4a	s=180c20	{cpu}%
+part	gpu	103	8	1
+t	-14	0	l	tiny:1	ff9a5a	s=180c20	GPU
+t	14	0	r	tiny:1	6affe0	s=180c20	{gput}°
+t	0	8	c	mid:1	ffd8a0-ff9a4a	s=180c20	{gpu}%
+part	date	62	4	0
+t	0	0	c	tiny:1	ff9a5a	s=180c20	{d} {mon}
+art	عوالم/عين الأعماق
+part	time	80	5	1
+t	0	0	c	mid:1	ffe48a-e8a83a	g=c88a2a	{hh}:{mm}
+part	cpu	60	24	1
+t	-14	0	l	tiny:1	5aa0b0	s=030912	CPU
+t	14	0	r	tiny:1	ffcf6a	s=030912	{cput}°
+t	0	8	c	mid:1	d8f8ff-7ac8d8	s=030912	{cpu}%
+part	gpu	97	24	1
+t	-14	0	l	tiny:1	5aa0b0	s=030912	GPU
+t	14	0	r	tiny:1	ffcf6a	s=030912	{gput}°
+t	0	8	c	mid:1	d8f8ff-7ac8d8	s=030912	{gpu}%
+part	date	80	16	0
+t	0	0	c	tiny:1	5aa0b0	s=030912	{d} {mon}
+art	عوالم/مزرعة الغروب
+part	time	60	4	1
+t	0	0	c	Press Start 2P:8	fff8e0	s=6a4a80	{hh}:{mm}
+part	cpu	28	110	1
+t	-25	3	l	tiny:1	ffc08a	o=3a4a1c	CPU
+e	26	0	r	mid:1	fff8e0	tiny:1	ffd85a	o=3a4a1c	cpu
+part	gpu	92	110	1
+t	-25	3	l	tiny:1	ffc08a	o=3a4a1c	GPU
+e	26	0	r	mid:1	fff8e0	tiny:1	ffd85a	o=3a4a1c	gpu
+part	date	60	15	0
+t	0	0	c	tiny:1	fff0d8	s=6a4a80	{d} {mon}
+art	عوالم/ملك الغزلان
+part	time	60	4	1
+t	0	0	c	mid:1	ffffff	s=3a8a88	{hh}:{mm}
+part	cpu	17	22	1
+t	-14	0	l	tiny:1	a8e8c0	o=1a3c34	CPU
+t	14	0	r	tiny:1	ffd0dc	o=1a3c34	{cput}°
+t	0	8	c	mid:1	fffbe0	o=1a3c34	{cpu}%
+part	gpu	104	22	1
+t	-14	0	l	tiny:1	a8e8c0	o=1a3c34	GPU
+t	14	0	r	tiny:1	ffd0dc	o=1a3c34	{gput}°
+t	0	8	c	mid:1	fffbe0	o=1a3c34	{gpu}%
+part	date	60	16	0
+t	0	0	c	tiny:1	ffffff	s=3a8a88	{d} {mon}
+art	عوالم/سارقة المتحف
+part	time	17	6	1
+t	0	0	c	mid:1	ff6a78	g=ff2a44	{hh}:{mm}
+part	cpu	28	110	1
+t	-25	3	l	tiny:1	d8a83a	o=0a0e20	CPU
+e	26	0	r	mid:1	eef2ff	tiny:1	ff8a94	o=0a0e20	cpu
+part	gpu	92	110	1
+t	-25	3	l	tiny:1	d8a83a	o=0a0e20	GPU
+e	26	0	r	mid:1	eef2ff	tiny:1	ff8a94	o=0a0e20	gpu
+part	date	104	8	0
+t	0	0	c	tiny:1	a8b8e0	s=0a0e20	{d} {mon}
+art	طبيعة/شفق قطبي
+part	time	60	5	1
+t	0	0	c	mid:1	eafff6-8affd0	g=2ad89a	{hh}:{mm}
+part	cpu	20	17	1
+t	-14	0	l	tiny:1	8ad8e8	s=050a1c	CPU
+t	14	0	r	tiny:1	ffd88a	s=050a1c	{cput}°
+t	0	8	c	mid:1	f0fff8-a0f0d8	s=050a1c	{cpu}%
+part	gpu	100	17	1
+t	-14	0	l	tiny:1	8ad8e8	s=050a1c	GPU
+t	14	0	r	tiny:1	ffd88a	s=050a1c	{gput}°
+t	0	8	c	mid:1	f0fff8-a0f0d8	s=050a1c	{gpu}%
+part	date	60	17	0
+t	0	0	c	tiny:1	b8e8e0	s=050a1c	{d} {mon}
+art	طبيعة/شلال
+part	time	60	4	1
+t	0	0	c	mid:1	1c6a7a	s=e8fff8	{hh}:{mm}
+part	cpu	28	110	1
+t	-25	3	l	tiny:1	9af0c8	o=0e3430	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffe07a	o=0e3430	cpu
+part	gpu	92	110	1
+t	-25	3	l	tiny:1	9af0c8	o=0e3430	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffe07a	o=0e3430	gpu
+part	date	60	15	0
+t	0	0	c	tiny:1	2a7a80	s=e8fff8	{d} {mon}
+art	طبيعة/منارة وعاصفة
+part	time	32	6	1
+t	0	0	c	mid:1	fff4c8-ffd070	s=0a101c	{hh}:{mm}
+part	cpu	17	22	1
+t	-14	0	l	tiny:1	e8707a	s=0a101c	CPU
+t	14	0	r	tiny:1	ffd070	s=0a101c	{cput}°
+t	0	8	c	mid:1	f0f4fa	s=0a101c	{cpu}%
+part	gpu	52	22	1
+t	-14	0	l	tiny:1	e8707a	s=0a101c	GPU
+t	14	0	r	tiny:1	ffd070	s=0a101c	{gput}°
+t	0	8	c	mid:1	f0f4fa	s=0a101c	{gpu}%
+part	date	32	45	0
+t	0	0	c	tiny:1	b8c8d8	s=0a101c	{d} {mon}
+art	طبيعة/مناطيد
+part	time	60	4	1
+t	0	0	c	Press Start 2P:8	fff8e0	s=3c4a90	{hh}:{mm}
+part	cpu	28	110	1
+t	-25	3	l	tiny:1	ffb0a0	o=3a1c2c	CPU
+e	26	0	r	mid:1	fff4e0	tiny:1	ffcf5a	o=3a1c2c	cpu
+part	gpu	92	110	1
+t	-25	3	l	tiny:1	ffb0a0	o=3a1c2c	GPU
+e	26	0	r	mid:1	fff4e0	tiny:1	ffcf5a	o=3a1c2c	gpu
+part	date	60	15	0
+t	0	0	c	tiny:1	fff0d8	s=4a5aa0	{d} {mon}
+art	طبيعة/العلا
+part	time	60	5	1
+t	0	0	c	mid:1	fff0d0-ffb87a	s=0a1030	{hh}:{mm}
+part	cpu	19	6	1
+t	-14	0	l	tiny:1	c8a0e0	s=0a1030	CPU
+t	14	0	r	tiny:1	ffb06a	s=0a1030	{cput}°
+t	0	8	c	mid:1	fff0d0	s=0a1030	{cpu}%
+part	gpu	101	6	1
+t	-14	0	l	tiny:1	c8a0e0	s=0a1030	GPU
+t	14	0	r	tiny:1	ffb06a	s=0a1030	{gput}°
+t	0	8	c	mid:1	fff0d0	s=0a1030	{gpu}%
+part	date	60	17	0
+t	0	0	c	tiny:1	e0b8d8	s=141a48	{d} {mon}
+art	طبيعة/ثقب أسود
+part	time	60	4	1
+t	0	0	c	mid:1	fff4d0-ff9a3a	g=ff6a1a	{hh}:{mm}
+part	cpu	18	5	1
+t	-14	0	l	tiny:1	b08ac0	s=020208	CPU
+t	14	0	r	tiny:1	ff7a4a	s=020208	{cput}°
+t	0	8	c	mid:1	fff0d0-ffc060	s=020208	{cpu}%
+part	gpu	102	5	1
+t	-14	0	l	tiny:1	b08ac0	s=020208	GPU
+t	14	0	r	tiny:1	ff7a4a	s=020208	{gput}°
+t	0	8	c	mid:1	fff0d0-ffc060	s=020208	{gpu}%
+part	date	26	110	0
+t	0	0	c	tiny:1	d8a07a	s=020208	{day} {d} {mon}
+art	حيوانات/أسماك الكوي
+part	time	70	4	1
+t	0	0	c	mid:1	fff4ec-ffb49a	o=0c3440	{hh}:{mm}
+part	cpu	28	98	1
+t	-25	3	l	tiny:1	ffa8c4	o=0c3440	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffb04a	o=0c3440	cpu
+part	gpu	28	110	1
+t	-25	3	l	tiny:1	ffa8c4	o=0c3440	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffb04a	o=0c3440	gpu
+part	date	70	15	0
+t	0	0	c	tiny:1	c8f4e8	o=0c3440	{d} {mon}
+art	حيوانات/قناديل البحر
+part	time	70	5	1
+t	0	0	c	mid:1	ffffff-ffb0e4	g=f07ac8	{hh}:{mm}
+part	cpu	28	98	1
+t	-25	3	l	tiny:1	7ad8f8	o=060e2e	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffc07a	o=060e2e	cpu
+part	gpu	28	110	1
+t	-25	3	l	tiny:1	7ad8f8	o=060e2e	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffc07a	o=060e2e	gpu
+part	date	100	110	0
+t	0	0	c	tiny:1	b8c8f8	o=060e2e	{d} {mon}
+art	حيوانات/شيبا
+part	time	32	4	1
+t	0	0	c	mid:1	ffffff	o=3a6a9a	{hh}:{mm}
+part	cpu	16	17	1
+t	-14	0	l	tiny:1	ffe4ee	o=3a6a9a	CPU
+t	14	0	r	tiny:1	ffe07a	o=3a6a9a	{cput}°
+t	0	8	c	mid:1	ffffff	o=3a6a9a	{cpu}%
+part	gpu	49	17	1
+t	-14	0	l	tiny:1	ffe4ee	o=3a6a9a	GPU
+t	14	0	r	tiny:1	ffe07a	o=3a6a9a	{gput}°
+t	0	8	c	mid:1	ffffff	o=3a6a9a	{gpu}%
+part	date	94	95	0
+t	0	0	c	tiny:1	fff0d8	o=6a3a24	{d} {mon}
+art	حيوانات/ديناصورات
+part	time	32	4	1
+t	0	0	c	Press Start 2P:8	ffe8b0-ffb04a	s=3a1430	{hh}:{mm}
+part	cpu	17	17	1
+t	-14	0	l	tiny:1	ffb090	s=3a1430	CPU
+t	14	0	r	tiny:1	ffd04a	s=3a1430	{cput}°
+t	0	8	c	mid:1	fff0c8	s=3a1430	{cpu}%
+part	gpu	52	17	1
+t	-14	0	l	tiny:1	ffb090	s=3a1430	GPU
+t	14	0	r	tiny:1	ffd04a	s=3a1430	{gput}°
+t	0	8	c	mid:1	fff0c8	s=3a1430	{gpu}%
+part	date	60	111	0
+t	0	0	c	tiny:1	e8ffc8	o=1c3a30	{d} {mon}
+art	مدن/ليل الرياض
+part	time	97	5	1
+t	0	0	c	mid:1	ffffff-a8d0ff	g=5a8aff	{hh}:{mm}
+part	cpu	28	110	1
+t	-25	3	l	tiny:1	8ac0ff	o=0c0e20	CPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffc85a	o=0c0e20	cpu
+part	gpu	92	110	1
+t	-25	3	l	tiny:1	8ac0ff	o=0c0e20	GPU
+e	26	0	r	mid:1	ffffff	tiny:1	ffc85a	o=0c0e20	gpu
+part	date	22	4	0
+t	0	0	c	tiny:1	b8c0f0	s=070a20	{d} {mon}
+art	مدن/مقهى والمطر
+part	time	88	8	1
+t	0	0	c	mid:1	fff4dc-ffcf8a	s=141a38	{hh}:{mm}
+part	cpu	90	97	1
+t	-25	3	l	tiny:1	f0a070	o=2a1610	CPU
+e	26	0	r	mid:1	fff4e0	tiny:1	ffb86a	o=2a1610	cpu
+part	gpu	90	109	1
+t	-25	3	l	tiny:1	f0a070	o=2a1610	GPU
+e	26	0	r	mid:1	fff4e0	tiny:1	ffb86a	o=2a1610	gpu
+part	date	32	8	0
+t	0	0	c	tiny:1	ffd8a0	s=141a38	{d} {mon}

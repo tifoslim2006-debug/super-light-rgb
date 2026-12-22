@@ -1,0 +1,5 @@
+# Takes away what install-sensors.ps1 and install-lights.ps1 put on the PC. PawnIO stays, because other programs may use it. Needs administrator.
+$dst = "$env:ProgramFiles\Super Light RGB"
+foreach ($t in 'Super Light RGB Sensors', 'Super Light RGB Lights') { if (Get-ScheduledTask $t -ErrorAction Ignore) { Stop-ScheduledTask $t; Unregister-ScheduledTask $t -Confirm:$false } }
+Get-Process OpenRGB, CpuSensor -ErrorAction Ignore | Where-Object { $_.Path -like "$dst\*" } | Stop-Process -Force; Start-Sleep 1
+if (Test-Path $dst) { Remove-Item $dst -Recurse -Force }

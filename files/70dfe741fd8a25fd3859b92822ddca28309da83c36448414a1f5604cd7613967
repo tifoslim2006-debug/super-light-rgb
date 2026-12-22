@@ -1,0 +1,32 @@
+# Installs the PawnIO driver (official signed setup) and the small CPU sensor helper. Needs administrator.
+param([string]$Setup, [string]$Log)
+$ErrorActionPreference = 'Stop'
+try {
+    Start-Transcript $Log -Force | Out-Null
+    $src = $PSScriptRoot; $dst = "$env:ProgramFiles\Super Light RGB"; $task = 'Super Light RGB Sensors'
+    if (-not (Test-Path "$env:ProgramFiles\PawnIO\PawnIOLib.dll")) {
+        $copy = Join-Path $env:SystemRoot "Temp\PawnIO_setup_$PID.exe"; Copy-Item $Setup $copy -Force        # a place only administrators can change
+        if ((Get-FileHash $copy -Algorithm SHA256).Hash -ne '1F519A22E47187F70A1379A48CA604981C4FCF694F4E65B734AAA74A9FBA3032') { throw 'wrong PawnIO file' }
+        $p = Start-Process $copy -ArgumentList '-install','-silent' -Wait -PassThru; "PawnIO setup exit $($p.ExitCode)"; Remove-Item $copy -Force
+        if ($p.ExitCode -notin 0, 3010) { throw "PawnIO setup failed: $($p.ExitCode)" }
+    }
+    if (Get-ScheduledTask $task -ErrorAction Ignore) { Stop-ScheduledTask $task }
+    New-Item -ItemType Directory -Force $dst | Out-Null
+    # Intel processors need another PawnIO module, from the same author's own release
+    if ((Get-CimInstance Win32_Processor | Select-Object -First 1).Manufacturer -eq 'GenuineIntel' -and -not (Test-Path "$dst\IntelMSR.bin")) {
+        [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12; $t = Join-Path $env:SystemRoot "Temp\slrgb_msr_$PID"; New-Item -ItemType Directory $t | Out-Null
+        try {
+            $ProgressPreference = 'SilentlyContinue'; Invoke-WebRequest 'https://github.com/namazso/PawnIO.Modules/releases/download/0.2.12/release_0_2_12.zip' -OutFile "$t\m.zip" -UseBasicParsing
+            if ((Get-FileHash "$t\m.zip" -Algorithm SHA256).Hash -ne '09698897CE19B92F1043A2E322CFCF0B1FE823E0B576971B178A65244FB0AF9D') { throw 'wrong module file' }
+            Expand-Archive "$t\m.zip" "$t\m"; $m = Get-ChildItem "$t\m" -Recurse -Filter IntelMSR.bin | Select-Object -First 1; if (-not $m) { throw 'IntelMSR.bin is missing' }; Copy-Item $m.FullName $dst -Force
+        } finally { Remove-Item $t -Recurse -Force -ErrorAction Ignore }
+    }
+    Copy-Item "$src\CpuSensor.exe", "$src\AMDFamily17.bin", "$src\PawnIO-modules-LGPL.txt" $dst -Force
+    $x = Start-Process "$dst\CpuSensor.exe" -ArgumentList '--test', "`"$dst\test.txt`"" -Wait -PassThru; "test exit $($x.ExitCode)"; Get-Content "$dst\test.txt"; Remove-Item "$dst\test.txt"
+    if ($x.ExitCode) { throw 'sensor test failed' }
+    $who = "$env:USERDOMAIN\$env:USERNAME"
+    Register-ScheduledTask $task -Force -Action (New-ScheduledTaskAction -Execute "$dst\CpuSensor.exe") -Trigger (New-ScheduledTaskTrigger -AtLogOn -User $who) `
+        -Principal (New-ScheduledTaskPrincipal -UserId $who -LogonType Interactive -RunLevel Highest) `
+        -Settings (New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit ([TimeSpan]::Zero)) | Out-Null
+    Start-ScheduledTask $task; 'INSTALLED'
+} catch { "FAILED: $_" } finally { Stop-Transcript | Out-Null }
